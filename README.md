@@ -1,5 +1,5 @@
 # Fsc-LCE
-Here is a clear and easy-to-understand complete explanation of Fsc lce by Rafa (also known as LCE-SeedMap-Android-Native), written in English as requested:
+
 What is the Meaning of "Fsc lce"?
 As you noted, the name stands for:
  * F — Find
